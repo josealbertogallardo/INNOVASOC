@@ -13,13 +13,13 @@ Datos clave:
 - Contacto: flopnog@upo.es · josealberto.gallardo@uca.es
 - Idioma del sitio: español
 
-Líneas de investigación (12): educación ambiental; educación para la salud; innovación educativa y nuevas tecnologías aplicadas a la educación; intervención socioeducativa; ocio y tiempo libre; inclusión educativa, interculturalidad y atención a la diversidad; desarrollo comunitario y animación sociocultural; pedagogía social y educación social; metodologías participativas; ciudadanía y participación social; educación emocional; educación para el desarrollo y la cohesión social.
+Ámbitos estratégicos (4) y sus líneas de investigación (12): 1) Educación e innovación: innovación educativa y nuevas tecnologías aplicadas a la educación; metodologías participativas; educación emocional. 2) Inclusión y desarrollo socioeducativo: inclusión educativa, interculturalidad y atención a la diversidad; intervención socioeducativa; pedagogía social y educación social. 3) Comunidad y transformación social: desarrollo comunitario y animación sociocultural; ciudadanía y participación social; educación para el desarrollo y la cohesión social. 4) Bienestar y sostenibilidad: educación para la salud; educación ambiental; ocio y tiempo libre.
 
 ## Web del grupo
 
 - [Página principal](https://josealbertogallardo.github.io/INNOVASOC/): presentación, noticias, líneas, equipo, redes, proyectos, publicaciones, eventos y contacto
 - [Presentación](https://josealbertogallardo.github.io/INNOVASOC/#presentacion): datos de constitución, adscripción y código PAIDI
-- [Líneas de investigación](https://josealbertogallardo.github.io/INNOVASOC/#lineas): descripción de las 12 líneas
+- [Ámbitos y líneas de investigación](https://josealbertogallardo.github.io/INNOVASOC/#lineas): 4 ámbitos estratégicos con sus 12 líneas
 - [Equipo](https://josealbertogallardo.github.io/INNOVASOC/#equipo): miembros, cargos y enlaces ORCID
 - [Redes y asociaciones](https://josealbertogallardo.github.io/INNOVASOC/#redes): grupos, universidades e instituciones colaboradoras
 - [Publicaciones](https://josealbertogallardo.github.io/INNOVASOC/#publicaciones): libros, artículos y capítulos de libro

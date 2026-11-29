@@ -18,20 +18,33 @@ INNOVASOC (Grupo de Investigación en Innovación Socioeducativa) investiga los 
 - Responsable: Fernando López Noguero
 - Ficha institucional: https://investiga.upo.es/grupos/197641/detalle
 
-## Líneas de investigación
+## Ámbitos estratégicos y líneas de investigación
 
-1. **Educación ambiental.** Propuestas educativas que promueven la conciencia ecológica, la sostenibilidad y una relación responsable con el entorno; formación de una ciudadanía comprometida con los retos ambientales y los Objetivos de Desarrollo Sostenible.
-2. **Educación para la salud.** Estrategias de promoción de la salud y de prevención desde una perspectiva educativa: estilos de vida saludables, autocuidado y bienestar integral a lo largo de la vida.
-3. **Innovación educativa y nuevas tecnologías aplicadas a la educación.** Experiencias de innovación docente y uso pedagógico de las tecnologías digitales: entornos virtuales de aprendizaje, competencia digital y nuevas formas de enseñar y aprender en contextos formales y no formales.
-4. **Intervención socioeducativa.** Diseño, aplicación y evaluación de programas de intervención con personas, grupos y comunidades en situación de vulnerabilidad, para favorecer su desarrollo personal y social, su autonomía y su participación.
-5. **Ocio y tiempo libre.** El ocio como derecho y como espacio educativo: contribución al desarrollo personal, la socialización, el bienestar y la calidad de vida de la infancia, la juventud, las personas adultas y las personas mayores.
-6. **Inclusión educativa, interculturalidad y atención a la diversidad.** Educación de calidad para todas las personas, sin exclusiones: diversidad funcional y necesidades específicas de apoyo educativo; educación intercultural y gestión de la diversidad cultural, lingüística y religiosa; igualdad de género y coeducación; prevención del abandono y del fracaso escolar; atención educativa a colectivos en riesgo de exclusión social.
-7. **Desarrollo comunitario y animación sociocultural.** Procesos de dinamización social y cultural que fortalecen el tejido comunitario y la implicación activa de la ciudadanía.
-8. **Pedagogía social y educación social.** Desarrollo teórico y práctico de la pedagogía social como disciplina y de la educación social como profesión: ámbitos de intervención, formación de profesionales y mejora de las prácticas.
-9. **Metodologías participativas.** Investigación-acción participativa, aprendizaje-servicio y otras estrategias de construcción colectiva del conocimiento.
-10. **Ciudadanía y participación social.** Educación para una ciudadanía activa, crítica y democrática; procesos de participación social y papel de la educación en sociedades más justas.
-11. **Educación emocional.** Desarrollo de las competencias emocionales y su relación con el bienestar, la convivencia, el aprendizaje y la prevención de conductas de riesgo, en los ámbitos escolar, familiar y comunitario.
-12. **Educación para el desarrollo y la cohesión social.** La educación como herramienta para la transformación social, la justicia global, la solidaridad y la cooperación.
+La actividad del grupo se organiza en cuatro ámbitos estratégicos que agrupan doce líneas de investigación y transferencia.
+
+### 1. Educación e innovación
+
+- **Innovación educativa y nuevas tecnologías aplicadas a la educación.** Experiencias de innovación docente y uso pedagógico de las tecnologías digitales: entornos virtuales de aprendizaje, competencia digital y nuevas formas de enseñar y aprender en contextos formales y no formales.
+- **Metodologías participativas.** Investigación-acción participativa, aprendizaje-servicio y otras estrategias de construcción colectiva del conocimiento.
+- **Educación emocional.** Desarrollo de las competencias emocionales y su relación con el bienestar, la convivencia, el aprendizaje y la prevención de conductas de riesgo, en los ámbitos escolar, familiar y comunitario.
+
+### 2. Inclusión y desarrollo socioeducativo
+
+- **Inclusión educativa, interculturalidad y atención a la diversidad.** Educación de calidad para todas las personas, sin exclusiones: diversidad funcional y necesidades específicas de apoyo educativo; educación intercultural y gestión de la diversidad cultural, lingüística y religiosa; igualdad de género y coeducación; prevención del abandono y del fracaso escolar; atención educativa a colectivos en riesgo de exclusión social.
+- **Intervención socioeducativa.** Diseño, aplicación y evaluación de programas de intervención con personas, grupos y comunidades en situación de vulnerabilidad, para favorecer su desarrollo personal y social, su autonomía y su participación.
+- **Pedagogía social y educación social.** Desarrollo teórico y práctico de la pedagogía social como disciplina y de la educación social como profesión: ámbitos de intervención, formación de profesionales y mejora de las prácticas.
+
+### 3. Comunidad y transformación social
+
+- **Desarrollo comunitario y animación sociocultural.** Procesos de dinamización social y cultural que fortalecen el tejido comunitario y la implicación activa de la ciudadanía.
+- **Ciudadanía y participación social.** Educación para una ciudadanía activa, crítica y democrática; procesos de participación social y papel de la educación en sociedades más justas.
+- **Educación para el desarrollo y la cohesión social.** La educación como herramienta para la transformación social, la justicia global, la solidaridad y la cooperación.
+
+### 4. Bienestar y sostenibilidad
+
+- **Educación para la salud.** Estrategias de promoción de la salud y de prevención desde una perspectiva educativa: estilos de vida saludables, autocuidado y bienestar integral a lo largo de la vida.
+- **Educación ambiental.** Propuestas educativas que promueven la conciencia ecológica, la sostenibilidad y una relación responsable con el entorno; formación de una ciudadanía comprometida con los retos ambientales y los Objetivos de Desarrollo Sostenible.
+- **Ocio y tiempo libre.** El ocio como derecho y como espacio educativo: contribución al desarrollo personal, la socialización, el bienestar y la calidad de vida de la infancia, la juventud, las personas adultas y las personas mayores.
 
 ## Equipo
 
