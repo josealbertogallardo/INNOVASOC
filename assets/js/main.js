@@ -101,6 +101,36 @@ if ('IntersectionObserver' in window && navLinks.length) {
 const year = document.getElementById('year');
 if (year) year.textContent = new Date().getFullYear();
 
+// Formulario de contacto: envío sin salir de la página mediante FormSubmit (si falla el JS, se envía de forma normal)
+const FORM_T = {
+  es: { sending: 'Enviando…', ok: '¡Gracias! Tu mensaje se ha enviado correctamente. Te responderemos lo antes posible.', error: 'No se ha podido enviar el mensaje. Inténtalo de nuevo más tarde.' },
+  en: { sending: 'Sending…', ok: 'Thank you! Your message has been sent. We will get back to you as soon as possible.', error: 'Your message could not be sent. Please try again later.' }
+}[LANG] || {};
+document.querySelectorAll('.contact-form[data-ajax]').forEach(form => {
+  const status = form.querySelector('.form-status');
+  const button = form.querySelector('button[type="submit"]');
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    if (form.elements._honey && form.elements._honey.value) return; // robot
+    button.disabled = true;
+    status.className = 'form-status';
+    status.textContent = FORM_T.sending;
+    try {
+      const res = await fetch(form.dataset.ajax, { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form) });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok || String(data.success) === 'false') throw new Error(data.message || res.status);
+      form.reset();
+      status.classList.add('ok');
+      status.textContent = FORM_T.ok;
+    } catch (err) {
+      status.classList.add('error');
+      status.textContent = FORM_T.error;
+    } finally {
+      button.disabled = false;
+    }
+  });
+});
+
 // Selector de idioma: conserva la sección actual (#ancla) al cambiar de idioma
 document.querySelectorAll('.lang-switch a').forEach(a => {
   a.addEventListener('click', () => { if (location.hash) a.href = a.getAttribute('href') + location.hash; });
