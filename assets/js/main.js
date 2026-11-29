@@ -1,3 +1,11 @@
+// Idioma de la página y ruta base a la raíz del sitio (en /en/ el <body> lleva data-base="../")
+const LANG = (document.documentElement.lang || "es").slice(0, 2);
+const BASE = document.body.dataset.base || "";
+const T = {
+  es: { pending: "Listado pendiente de completar.", open: "Acceso abierto" },
+  en: { pending: "List to be completed.", open: "Open access" }
+}[LANG] || { pending: "Listado pendiente de completar.", open: "Acceso abierto" };
+
 // Menú móvil
 const toggle = document.querySelector('.nav-toggle');
 const nav = document.getElementById('nav');
@@ -30,7 +38,7 @@ if (toggle && nav) {
     const lista = [...(data[tipo] || [])].sort((x, y) => y.y - x.y);
     const tab = document.querySelector(`[aria-controls="pub-${tipo}"]`);
     if (tab) tab.insertAdjacentHTML('beforeend', ` <span class="count">${lista.length}</span>`);
-    if (!lista.length) { box.innerHTML = '<p class="pending">Listado pendiente de completar.</p>'; return; }
+    if (!lista.length) { box.innerHTML = `<p class="pending">${T.pending}</p>`; return; }
 
     let html = '', anio = null;
     lista.forEach(p => {
@@ -39,7 +47,7 @@ if (toggle && nav) {
         anio = p.y;
         html += `<h3 class="pub-year">${anio}</h3><ol class="pubs">`;
       }
-      const enlace = p.u ? ` <a class="pub-link" href="${esc(p.u)}" target="_blank" rel="noopener">${p.u.includes('doi.org') ? 'DOI' : 'Acceso abierto'}</a>` : '';
+      const enlace = p.u ? ` <a class="pub-link" href="${esc(p.u)}" target="_blank" rel="noopener">${p.u.includes('doi.org') ? 'DOI' : T.open}</a>` : '';
       html += `<li><span class="pub-authors">${autores(p.a)}</span> (${p.y}). <span class="pub-title">${esc(p.t)}</span>. <span class="pub-source">${esc(p.f)}</span>.${enlace}</li>`;
     });
     box.innerHTML = html + '</ol>';
@@ -52,7 +60,7 @@ document.querySelectorAll('.avatar[data-foto]').forEach(av => {
   img.alt = '';
   img.decoding = 'async';
   img.onload = () => { av.textContent = ''; av.appendChild(img); };
-  img.src = `assets/img/equipo/${av.dataset.foto}.jpg`;
+  img.src = `${BASE}assets/img/equipo/${av.dataset.foto}.jpg`;
 });
 
 // Pestañas (publicaciones)
@@ -92,3 +100,8 @@ if ('IntersectionObserver' in window && navLinks.length) {
 // Año en el pie
 const year = document.getElementById('year');
 if (year) year.textContent = new Date().getFullYear();
+
+// Selector de idioma: conserva la sección actual (#ancla) al cambiar de idioma
+document.querySelectorAll('.lang-switch a').forEach(a => {
+  a.addEventListener('click', () => { if (location.hash) a.href = a.getAttribute('href') + location.hash; });
+});

@@ -7,7 +7,8 @@ Sitio estático (HTML + CSS + JavaScript, sin dependencias ni compilación), pre
 ## Estructura
 
 ```
-index.html            Página principal
+index.html            Página principal (español)
+en/index.html         Versión en inglés (mantener sincronizada con index.html)
 robots.txt            Reglas para rastreadores (efectivo solo con dominio propio)
 sitemap.xml           Mapa del sitio
 llms.txt              Resumen para buscadores de IA / LLMs
@@ -76,7 +77,7 @@ Los rastreadores solo leen `robots.txt` en la **raíz del dominio**. Mientras la
 
 La URL base `https://josealbertogallardo.github.io/INNOVASOC/` está escrita, siempre igual, en estos archivos:
 
-- `index.html`: `canonical`, `hreflang`, `og:url`, `og:image`, `twitter:image` y todos los `@id`/`url` del JSON-LD.
+- `index.html` y `en/index.html`: `canonical`, `hreflang`, `og:url`, `og:image`, `twitter:image` y todos los `@id`/`url` del JSON-LD.
 - `sitemap.xml`: `<loc>` e `<image:loc>`.
 - `robots.txt`: línea `Sitemap:`.
 - `llms.txt` y `llms-full.txt`: enlaces a la web.
@@ -86,7 +87,7 @@ Basta con buscar y reemplazar esa cadena por la nueva URL (terminada en `/`). Po
 ```powershell
 $old = 'https://josealbertogallardo.github.io/INNOVASOC/'
 $new = 'https://www.ejemplo.es/'
-foreach ($f in 'index.html','sitemap.xml','robots.txt','llms.txt','llms-full.txt') {
+foreach ($f in 'index.html','en/index.html','sitemap.xml','robots.txt','llms.txt','llms-full.txt') {
   $t = [IO.File]::ReadAllText($f); [IO.File]::WriteAllText($f, $t.Replace($old, $new))
 }
 ```
@@ -97,3 +98,9 @@ Después:
 2. Con el dominio en la raíz, `robots.txt` y `llms.txt` pasan a ser efectivos en `https://dominio/robots.txt` y `https://dominio/llms.txt`.
 3. Dar de alta el nuevo dominio en Search Console (mejor como propiedad de *Dominio*, verificada por DNS) y en Bing, y enviar de nuevo el sitemap. GitHub Pages redirige automáticamente (301) la URL antigua al dominio propio, lo que basta para que Google traslade la indexación (la herramienta *Cambio de dirección* de Search Console solo admite propiedades de raíz de dominio, así que no se puede usar desde `github.io/INNOVASOC/`).
 4. Pedir a la UPO y a los perfiles de los miembros que actualicen el enlace a la web.
+
+## Idiomas
+
+La web está en **español** (`index.html`, versión principal) y en **inglés** (`en/index.html`). Ambas comparten estilos, imágenes y el listado de publicaciones (`assets/`), y se enlazan con la pestaña **ES | EN** de la cabecera, que conserva la sección en la que se está.
+
+Al cambiar un texto en `index.html`, aplica el cambio equivalente en `en/index.html`. Las referencias de las publicaciones no se traducen. Los identificadores de sección (`#noticias`, `#equipo`…) deben ser los mismos en ambas versiones.
