@@ -205,6 +205,8 @@ img { max-width: 100%; height: auto; }
 .form-status { margin: 0; font-weight: 600; font-size: .92rem; }
 .form-status.ok { color: var(--turquesa-texto); }
 .form-status.error { color: #B42318; }
+.form-status .btn-ghost-dark { display: inline-block; margin-top: .6rem; padding: .55rem 1.1rem; border: 2px solid var(--azul); color: var(--azul); border-radius: 999px; text-decoration: none; font-weight: 700; }
+.form-status .btn-ghost-dark:hover { background: var(--azul); color: var(--blanco); }
 
 /* Pie */
 .site-footer { background: var(--azul-oscuro); color: var(--fondo); padding: 2.5rem 0; }

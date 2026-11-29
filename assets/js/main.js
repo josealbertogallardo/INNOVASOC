@@ -101,22 +101,35 @@ if ('IntersectionObserver' in window && navLinks.length) {
 const year = document.getElementById('year');
 if (year) year.textContent = new Date().getFullYear();
 
-// Formulario de contacto: envío sin salir de la página mediante FormSubmit (si falla el JS, se envía de forma normal)
+// Formulario de contacto: envío sin salir de la página mediante FormSubmit (si falla el JS, se envía de forma normal).
+// Si el servicio no responde en FORM_TIMEOUT ms o devuelve error, se ofrece enviar el mismo mensaje por correo (mailto).
+const FORM_TIMEOUT = 15000;
 const FORM_T = {
-  es: { sending: 'Enviando…', ok: '¡Gracias! Tu mensaje se ha enviado correctamente. Te responderemos lo antes posible.', error: 'No se ha podido enviar el mensaje. Inténtalo de nuevo más tarde.' },
-  en: { sending: 'Sending…', ok: 'Thank you! Your message has been sent. We will get back to you as soon as possible.', error: 'Your message could not be sent. Please try again later.' }
+  es: { sending: 'Enviando…', ok: '¡Gracias! Tu mensaje se ha enviado correctamente. Te responderemos lo antes posible.',
+        error: 'No hemos podido enviar el mensaje desde la web en este momento. Puedes enviárnoslo por correo electrónico: tu texto ya está preparado.',
+        mail: 'Enviar por correo electrónico', subject: 'Consulta desde la web de INNOVASOC' },
+  en: { sending: 'Sending…', ok: 'Thank you! Your message has been sent. We will get back to you as soon as possible.',
+        error: 'We could not send your message from the website right now. You can send it by email instead: your text is ready to go.',
+        mail: 'Send by email', subject: 'Enquiry from the INNOVASOC website' }
 }[LANG] || {};
 document.querySelectorAll('.contact-form[data-ajax]').forEach(form => {
   const status = form.querySelector('.form-status');
   const button = form.querySelector('button[type="submit"]');
+  const mailtoFromForm = () => {
+    const f = form.elements;
+    const body = `${f.mensaje.value}\n\n— ${f.nombre.value} <${f.email.value}>`;
+    return `mailto:${form.dataset.email}?subject=${encodeURIComponent(f.asunto.value || FORM_T.subject)}&body=${encodeURIComponent(body)}`;
+  };
   form.addEventListener('submit', async e => {
     e.preventDefault();
     if (form.elements._honey && form.elements._honey.value) return; // robot
     button.disabled = true;
     status.className = 'form-status';
     status.textContent = FORM_T.sending;
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), FORM_TIMEOUT);
     try {
-      const res = await fetch(form.dataset.ajax, { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form) });
+      const res = await fetch(form.dataset.ajax, { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form), signal: ctrl.signal });
       const data = await res.json().catch(() => ({}));
       if (!res.ok || String(data.success) === 'false') throw new Error(data.message || res.status);
       form.reset();
@@ -124,8 +137,16 @@ document.querySelectorAll('.contact-form[data-ajax]').forEach(form => {
       status.textContent = FORM_T.ok;
     } catch (err) {
       status.classList.add('error');
-      status.textContent = FORM_T.error;
+      status.textContent = FORM_T.error + ' ';
+      if (form.dataset.email) {
+        const a = document.createElement('a');
+        a.className = 'btn btn-ghost-dark';
+        a.href = mailtoFromForm();
+        a.textContent = FORM_T.mail;
+        status.appendChild(a);
+      }
     } finally {
+      clearTimeout(timer);
       button.disabled = false;
     }
   });
