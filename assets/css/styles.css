@@ -165,6 +165,8 @@ img { max-width: 100%; height: auto; }
 .timeline { list-style: none; padding: 0 !important; }
 .timeline li { display: flex; gap: 1rem; padding: .6rem 0; border-bottom: 1px solid var(--fondo); }
 .timeline strong { color: var(--azul); min-width: 3rem; }
+.timeline .tl-text { font-size: .93rem; line-height: 1.5; }
+.timeline .tl-title { display: block; font-weight: 700; color: var(--texto); margin-bottom: .2rem; }
 
 /* Pestañas de publicaciones */
 .tabs { margin-top: 2rem; }
