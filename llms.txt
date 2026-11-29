@@ -17,7 +17,7 @@ Datos clave:
 
 ## Web del grupo
 
-- [Página principal](https://josealbertogallardo.github.io/INNOVASOC/): presentación, noticias, líneas, equipo, redes, proyectos, publicaciones, eventos y contacto
+- [Página principal](https://josealbertogallardo.github.io/INNOVASOC/): presentación, actividad reciente (noticias y eventos), ámbitos y líneas, equipo, redes, proyectos, publicaciones y contacto
 - [Presentación](https://josealbertogallardo.github.io/INNOVASOC/#presentacion): datos de constitución, adscripción y código PAIDI
 - [Ámbitos y líneas de investigación](https://josealbertogallardo.github.io/INNOVASOC/#lineas): 4 ámbitos estratégicos con sus 12 líneas
 - [Equipo](https://josealbertogallardo.github.io/INNOVASOC/#equipo): miembros, cargos y enlaces ORCID

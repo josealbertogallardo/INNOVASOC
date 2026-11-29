@@ -86,7 +86,8 @@ img { max-width: 100%; height: auto; }
 
 /* Accesos rápidos */
 .quick { margin-top: -2.5rem; position: relative; }
-.quick-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: .75rem; }
+.quick-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: .75rem; }
+.anchor-alias { display: block; height: 0; }
 .quick-card { background: var(--blanco); border-radius: var(--radius); padding: 1rem; text-decoration: none; color: var(--texto); box-shadow: 0 6px 20px rgba(0,40,90,.12); border-top: 4px solid var(--azul); transition: transform .15s; }
 .quick-card:hover { transform: translateY(-3px); border-top-color: var(--turquesa); }
 .quick-card span { display: block; font-family: var(--font-titulos); font-weight: 700; color: var(--azul); }
