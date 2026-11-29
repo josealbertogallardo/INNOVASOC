@@ -168,6 +168,7 @@ img { max-width: 100%; height: auto; }
 .timeline .tl-text { font-size: .93rem; line-height: 1.5; }
 .timeline .tl-title { display: block; font-weight: 700; color: var(--texto); margin-bottom: .2rem; }
 .timeline .tl-text em { display: block; color: var(--gris); font-size: .88rem; }
+.timeline .tl-multi .tl-title:not(:first-child) { margin-top: .7rem; padding-top: .7rem; border-top: 1px dashed var(--fondo); }
 
 /* Pestañas de publicaciones */
 .tabs { margin-top: 2rem; }
