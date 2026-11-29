@@ -104,15 +104,3 @@ Después:
 La web está en **español** (`index.html`, versión principal) y en **inglés** (`en/index.html`). Ambas comparten estilos, imágenes y el listado de publicaciones (`assets/`), y se enlazan con la pestaña **ES | EN** de la cabecera, que conserva la sección en la que se está.
 
 Al cambiar un texto en `index.html`, aplica el cambio equivalente en `en/index.html`. Las referencias de las publicaciones no se traducen. Los identificadores de sección (`#noticias`, `#equipo`…) deben ser los mismos en ambas versiones.
-
-## Formulario de contacto
-
-El formulario de la sección Contacto (en español y en inglés) envía los mensajes a **josealberto.gallardo@uca.es** a través de [FormSubmit](https://formsubmit.co/), un servicio gratuito que no necesita servidor propio ni cuenta.
-
-**Activación (una sola vez):** el primer mensaje que se envíe desde la web publicada no llega todavía. FormSubmit manda a josealberto.gallardo@uca.es un correo de confirmación con un botón *Activate Form*; hay que pulsarlo. A partir de ese momento, todos los mensajes llegan a esa bandeja (revisa también la carpeta de spam).
-
-**Opcional – ocultar el correo en el código:** tras la activación, FormSubmit envía una dirección alternativa del tipo `https://formsubmit.co/abc123…`. Si se sustituye `josealberto.gallardo@uca.es` por ese identificador en los atributos `action` y `data-ajax` del formulario (en `index.html` y `en/index.html`), el correo deja de aparecer en el HTML.
-
-**Cambiar el destinatario:** sustituir la dirección en `action` y `data-ajax` de ambos formularios y repetir la activación.
-
-**Protección y privacidad:** el formulario incluye un campo oculto anti-spam (`_honey`) y una casilla obligatoria de consentimiento. Conviene revisar con el servicio de protección de datos de la universidad si se necesita enlazar una política de privacidad más completa.
