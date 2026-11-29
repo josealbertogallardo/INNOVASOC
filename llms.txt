@@ -24,6 +24,7 @@ Datos clave:
 - [Redes y asociaciones](https://josealbertogallardo.github.io/INNOVASOC/#redes): grupos, universidades e instituciones colaboradoras
 - [Publicaciones](https://josealbertogallardo.github.io/INNOVASOC/#publicaciones): libros, artículos y capítulos de libro
 - [Contacto](https://josealbertogallardo.github.io/INNOVASOC/#contacto): correos electrónicos y web institucional
+- [X (Twitter) @GI_INNOVASOC](https://x.com/GI_INNOVASOC): cuenta del grupo en X
 - [English version](https://josealbertogallardo.github.io/INNOVASOC/en/): versión de la web en inglés (Research Group on Socio-Educational Innovation, Pablo de Olavide University)
 
 ## Información completa

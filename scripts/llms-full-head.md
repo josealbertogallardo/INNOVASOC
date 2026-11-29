@@ -70,7 +70,7 @@ El grupo mantiene además vínculos con centros educativos, administraciones pú
 ## Contacto
 
 - Correo electrónico: flopnog@upo.es · josealberto.gallardo@uca.es
-- Redes sociales: @GI_INNOVASOC
+- Redes sociales: @GI_INNOVASOC en X (https://x.com/GI_INNOVASOC)
 - Web institucional: https://investiga.upo.es/grupos/197641/detalle
 - Dirección: Departamento de Educación y Psicología Social, Universidad Pablo de Olavide, Sevilla (España)
 
