@@ -104,3 +104,15 @@ Después:
 La web está en **español** (`index.html`, versión principal) y en **inglés** (`en/index.html`). Ambas comparten estilos, imágenes y el listado de publicaciones (`assets/`), y se enlazan con la pestaña **ES | EN** de la cabecera, que conserva la sección en la que se está.
 
 Al cambiar un texto en `index.html`, aplica el cambio equivalente en `en/index.html`. Las referencias de las publicaciones no se traducen. Los identificadores de sección (`#noticias`, `#equipo`…) deben ser los mismos en ambas versiones.
+
+## Actualizar las publicaciones
+
+Las publicaciones (`assets/js/publicaciones.js`) se obtienen de los perfiles institucionales de Jose Alberto Gallardo López (UCA), Fernando López Noguero y Juan Agustín Morón Marchena (UPO) e Irene García Lázaro (Prisma, US). Para añadir las nuevas, desde la carpeta del proyecto:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File scripts\actualizar-publicaciones.ps1 -DryRun   # muestra qué hay de nuevo, sin cambiar nada
+powershell -ExecutionPolicy Bypass -File scripts\actualizar-publicaciones.ps1           # añade las nuevas a la web
+powershell -ExecutionPolicy Bypass -File scripts\build-llms-full.ps1                    # actualiza llms-full.txt
+```
+
+El script solo **añade** publicaciones que no estén ya (evita duplicados y traducciones de un mismo artículo), normaliza autores y fuentes, y hace pausas entre peticiones para no saturar los portales. Conviene revisar el resultado antes de publicarlo. Para incluir a otro miembro, añade su perfil a la lista `$Perfiles` del script.
