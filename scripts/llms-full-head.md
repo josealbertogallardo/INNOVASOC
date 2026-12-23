@@ -56,7 +56,7 @@ La actividad del grupo se organiza en cuatro ámbitos estratégicos que agrupan 
 | Irene García Lázaro | Profesora, Universidad de Sevilla | https://orcid.org/0000-0001-6000-8424 | https://prisma.us.es/investigador/7021 |
 | David Muñoz Villaraviz | Profesor, CEIP San José Obrero (Sevilla) | https://orcid.org/0000-0003-3422-518X | — |
 | Miguel Ángel Yunta Ibarrondo | Profesor, Universidad Internacional de Valencia | https://orcid.org/0000-0002-4894-652X | — |
-| Antonio Delgado Baena | Profesor, Universidad Pablo de Olavide | https://orcid.org/0000-0002-5910-2349 | https://investiga.upo.es/investigadores/2177520/detalle |
+| Antonio Delgado Baena | Profesor, Universidad de Sevilla | https://orcid.org/0000-0002-5910-2349 | — |
 
 ## Redes y colaboraciones
 
